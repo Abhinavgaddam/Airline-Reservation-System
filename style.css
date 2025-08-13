@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #004e92, #000428);
+  color: white;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.screen {
+  max-width: 420px;
+  width: 90vw;
+  padding: 25px 30px;
+  background: rgba(255 255 255 / 0.1);
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.7);
+  text-align: center;
+  display: none;
+  flex-direction: column;
+}
+
+.screen.active {
+  display: flex;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+  letter-spacing: 1.2px;
+}
+
+input, select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1em;
+}
+
+button {
+  background: #00c6ff;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  padding: 12px 25px;
+  margin: 10px 5px 0 5px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  user-select: none;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+}
+
+.error {
+  color: #ff6b6b;
+  font-weight: 700;
+  margin-top: 10px;
+  min-height: 24px;
+}
+
+pre {
+  background: rgba(255 255 255 / 0.15);
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 15px;
+  text-align: left;
+  font-size: 0.95em;
+  white-space: pre-wrap;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+}

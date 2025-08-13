@@ -1,0 +1,9 @@
+pramod		1009		80000.00
+pramod		1009		80000.00
+rishu		2001		1500.00
+rishmitha		2005		3500.00
+rishmitha		2004		5500.00
+rishmitha		2001		1500.00
+rishmitha		2005		3500.00
+rishu		2008		60000.00
+Rishmitha		2001		1500.00
